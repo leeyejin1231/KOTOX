@@ -18,14 +18,14 @@
     <a href="https://huggingface.co/datasets/ssgyejin/KOTOX"><b>🤗 </b>Hugging Face Link</a>
 </div><br>
 
-<span style="color: red">❗️**\*Warning**: this document contains content that may be offensive or upsetting.\*</span>
+<span style="color: red">❗️**Warning**: this document contains content that may be offensive or upsetting.</span>
 
 > **KOTOX**, the first Korean dataset for deobfuscation and detoxification, was built using linguistically grounded transformation rules to handle obfuscated toxic expressions.
 
 ## 🧪 About KOTOX
 
 <p align="center">
-  <img src="./assets/motivation.png" alt="KOTOX motivation" width="350"/>
+  <img src="./assets/motivation.png" alt="KOTOX motivation" width="500"/>
 </p>
 
 **KOTOX** is the **first Korean dataset** designed for **deobfuscation** and **detoxification** of toxic language. Built from linguistically grounded transformation rules, it introduces obfuscated instances to model how users disguise offensive expressions in Korean.
@@ -187,13 +187,14 @@ $ ./train_examples.sh
 ## Citation
 
 ```
-@misc{lee2025kotoxkoreantoxicdataset,
-      title={KOTOX: A Korean Toxic Dataset for Deobfuscation and Detoxification},
+@misc{lee2026unifiedbenchmarkdetectingrecovering,
+      title={A Unified Benchmark for Detecting, Recovering and Detoxifying Obfuscated Korean Toxicity}, 
       author={Yejin Lee and Su-Hyeon Kim and Hyundong Jin and Dayoung Kim and Yeonsoo Kim and Yo-Sub Han},
-      year={2025},
+      year={2026},
       eprint={2510.10961},
       archivePrefix={arXiv},
       primaryClass={cs.CL},
-      url={https://arxiv.org/abs/2510.10961},
+      url={https://arxiv.org/abs/2510.10961}, 
+}
 }
 ```
