@@ -25,7 +25,7 @@
 ## 🧪 About KOTOX
 
 <p align="center">
-  <img src="./assets/motivation.png" alt="KOTOX motivation" width="500"/>
+  <img src="./assets/motivation.png" alt="KOTOX motivation"/>
 </p>
 
 **KOTOX** is the **first Korean dataset** designed for **deobfuscation** and **detoxification** of toxic language. Built from linguistically grounded transformation rules, it introduces obfuscated instances to model how users disguise offensive expressions in Korean.
@@ -77,7 +77,7 @@ The dataset enables **three complementary tasks**:
 ## 🏗️ Dataset Construction
 
 <p align="center">
-  <img src="./assets/overview.png" alt="KOTOX overview" width="650"/>
+  <img src="./assets/overview.png" alt="KOTOX overview"/>
 </p>
 
 ### Base Corpus
@@ -188,13 +188,13 @@ $ ./train_examples.sh
 
 ```
 @misc{lee2026unifiedbenchmarkdetectingrecovering,
-      title={A Unified Benchmark for Detecting, Recovering and Detoxifying Obfuscated Korean Toxicity}, 
+      title={A Unified Benchmark for Detecting, Recovering and Detoxifying Obfuscated Korean Toxicity},
       author={Yejin Lee and Su-Hyeon Kim and Hyundong Jin and Dayoung Kim and Yeonsoo Kim and Yo-Sub Han},
       year={2026},
       eprint={2510.10961},
       archivePrefix={arXiv},
       primaryClass={cs.CL},
-      url={https://arxiv.org/abs/2510.10961}, 
+      url={https://arxiv.org/abs/2510.10961},
 }
 }
 ```
